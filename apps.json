@@ -1,0 +1,2010 @@
+{
+  "name": "ONEJailbreak",
+  "identifier": "com.qbap.onejailbreak",
+  "subtitle": "IPA apps from github.com/qbap/ONEJailbreak",
+  "website": "https://github.com/qbap/ONEJailbreak",
+  "apps": [
+    {
+      "name": "AppsDump2",
+      "bundleIdentifier": "cn.bswbw.AppsDump",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "AppsDump2 — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "buildVersion": "2",
+          "date": "2026-11-29",
+          "size": 921217,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/AppDump2-2.0.3.ipa",
+          "localizedDescription": "AppsDump2 (AppDump2-2.0.3.ipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.0.2",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 3399842,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/AppDump2-2.0.2.ipa",
+          "localizedDescription": "AppsDump2 (AppDump2-2.0.2.ipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 3799997,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/AppDump2-2.0.ipa",
+          "localizedDescription": "AppsDump2 (AppDump2-2.0.ipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 3770355,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/AppDump2.0a.ipa",
+          "localizedDescription": "AppsDump2 (AppDump2.0a.ipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.2",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 3634442,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/AppDump2-1.2.ipa",
+          "localizedDescription": "AppsDump2 (AppDump2-1.2.ipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.2",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 3274107,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/AppDump2.ipa",
+          "localizedDescription": "AppsDump2 (AppDump2.ipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "2.0.3",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/AppDump2-2.0.3.ipa",
+      "size": 921217
+    },
+    {
+      "name": "AppsDump2",
+      "bundleIdentifier": "cn.gblw.AppsDump",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "AppsDump2 — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "4.0.9",
+          "buildVersion": "2",
+          "date": "2026-11-29",
+          "size": 4581170,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/AppsDump3.tipa",
+          "localizedDescription": "AppsDump3 (AppsDump3.tipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.0.7-1",
+          "buildVersion": "-2",
+          "date": "2026-11-29",
+          "size": 989854,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/AppDump2.0.7-1.tipa",
+          "localizedDescription": "AppsDump2 (AppDump2.0.7-1.tipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.0.7",
+          "buildVersion": "-2",
+          "date": "2026-11-29",
+          "size": 997323,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/AppDump2-2.0.7.ipa",
+          "localizedDescription": "AppsDump2 (AppDump2-2.0.7.ipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.0.6-2",
+          "buildVersion": "-2",
+          "date": "2026-11-29",
+          "size": 619023,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/AppDump2-2.0.6-2.ipa",
+          "localizedDescription": "AppsDump2 (AppDump2-2.0.6-2.ipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.0.6",
+          "buildVersion": "-1",
+          "date": "2026-11-29",
+          "size": 614335,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/AppDump2-2.0.6.ipa",
+          "localizedDescription": "AppsDump2 (AppDump2-2.0.6.ipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.0.5",
+          "buildVersion": "-1",
+          "date": "2026-11-29",
+          "size": 941660,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/AppDump2-2.0.5.ipa",
+          "localizedDescription": "AppsDump2 (AppDump2-2.0.5.ipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "4.0.9",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/AppsDump3.tipa",
+      "size": 4581170
+    },
+    {
+      "name": "AppCake",
+      "bundleIdentifier": "com.iphonecake.appcakej",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "AppCake — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "7.0.3",
+          "buildVersion": "81",
+          "date": "2026-11-29",
+          "size": 12898661,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Appcake.ipa",
+          "localizedDescription": "AppCake (Appcake.ipa)",
+          "minOSVersion": "11.0"
+        }
+      ],
+      "version": "7.0.3",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Appcake.ipa",
+      "size": 12898661
+    },
+    {
+      "name": "Asspp",
+      "bundleIdentifier": "wiki.qaq.Asspp",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "Asspp — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "3.0",
+          "buildVersion": "25",
+          "date": "2026-11-29",
+          "size": 9691591,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Asspp_3.0.ipa",
+          "localizedDescription": "Asspp (Asspp_3.0.ipa)",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "3.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Asspp_3.0.ipa",
+      "size": 9691591
+    },
+    {
+      "name": "Battman",
+      "bundleIdentifier": "com.torrekie.Battman",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "Battman — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 409806,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Battman.ipa",
+          "localizedDescription": "Battman (Battman.ipa)"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Battman.ipa",
+      "size": 409806
+    },
+    {
+      "name": "AppValley Limitless",
+      "bundleIdentifier": "com.cmss.jinshanim",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "AppValley Limitless — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1569668,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Blacklist-KFD.ipa",
+          "localizedDescription": "AppValley Limitless (Blacklist-KFD.ipa)",
+          "minOSVersion": "15.5"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Blacklist-KFD.ipa",
+      "size": 1569668
+    },
+    {
+      "name": "Blacklist",
+      "bundleIdentifier": "com.AppInstalleriOS.Blacklist",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "Blacklist — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1281923,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Blacklist.ipa",
+          "localizedDescription": "Blacklist (Blacklist.ipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Blacklist.ipa",
+      "size": 1281923
+    },
+    {
+      "name": "BullfrogAssistant",
+      "bundleIdentifier": "com.flyingbullfrog.bullfrogassistant",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "BullfrogAssistant — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "buildVersion": "2210",
+          "date": "2026-11-29",
+          "size": 17311690,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/BullfrogAssistant_2.2.1.ipa",
+          "localizedDescription": "BullfrogAssistant (BullfrogAssistant_2.2.1.ipa)",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "version": "2.2.1",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/BullfrogAssistant_2.2.1.ipa",
+      "size": 17311690
+    },
+    {
+      "name": "Ciné Mate",
+      "bundleIdentifier": "com.cinemtt.apt",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "Ciné Mate — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "buildVersion": "3",
+          "date": "2026-11-29",
+          "size": 10848574,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/CineMate.ipa",
+          "localizedDescription": "Ciné Mate (CineMate.ipa)",
+          "minOSVersion": "12.4"
+        }
+      ],
+      "version": "1.0.3",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/CineMate.ipa",
+      "size": 10848574
+    },
+    {
+      "name": "DowngradeApp",
+      "bundleIdentifier": "com.netskao.downgradeapp",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "DowngradeApp — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.2-1",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1311321,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/DowngradeApp_1.2-1.tipa",
+          "localizedDescription": "DowngradeApp (DowngradeApp_1.2-1.tipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.1-9",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 543623,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/DowngradeApp_With_TrollStore_1.1-9.ipa",
+          "localizedDescription": "DowngradeApp (DowngradeApp_With_TrollStore_1.1-9.ipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.1-8",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 524559,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/DowngradeApp_With_TrollStore_1.1-8.ipa",
+          "localizedDescription": "DowngradeApp (DowngradeApp_With_TrollStore_1.1-8.ipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.1-8",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 524559,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/DowngradeApp_With_TrollStore_1.1-8.tipa",
+          "localizedDescription": "DowngradeApp (DowngradeApp_With_TrollStore_1.1-8.tipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "1.2-1",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/DowngradeApp_1.2-1.tipa",
+      "size": 1311321
+    },
+    {
+      "name": "DumpDecrypter",
+      "bundleIdentifier": "com.netskao.dumpdecrypter",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "DumpDecrypter — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.4-9",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 483149,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/DumpDecrypter_1.4-9.tipa",
+          "localizedDescription": "DumpDecrypter (DumpDecrypter_1.4-9.tipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.4-8",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 483360,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/DumpDecrypter_1.4-8.tipa",
+          "localizedDescription": "DumpDecrypter (DumpDecrypter_1.4-8.tipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.4-6",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 449688,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/DumpDecrypter_1.4-6.tipa",
+          "localizedDescription": "DumpDecrypter (DumpDecrypter_1.4-6.tipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.4-5",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 447256,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/DumpDecrypter_1.4-5.tipa",
+          "localizedDescription": "DumpDecrypter (DumpDecrypter_1.4-5.tipa)",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.4-9",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/DumpDecrypter_1.4-9.tipa",
+      "size": 483149
+    },
+    {
+      "name": "ESign+Install",
+      "bundleIdentifier": "com.yyyue.YYYCertFix.p",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "ESign+Install — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 867796,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/ESign_Install_KFD_MDC.ipa",
+          "localizedDescription": "ESign+Install (ESign_Install_KFD_MDC.ipa)",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/ESign_Install_KFD_MDC.ipa",
+      "size": 867796
+    },
+    {
+      "name": "GBA4iOS",
+      "bundleIdentifier": "com.macbuildserver.GBA4iOS",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "GBA4iOS — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "2.1_go_retro",
+          "buildVersion": "2.1_go_retro",
+          "date": "2026-11-29",
+          "size": 11409137,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/GBA4iOS_v2.1.1.ipa",
+          "localizedDescription": "GBA4iOS (GBA4iOS_v2.1.1.ipa)",
+          "minOSVersion": "9.0"
+        }
+      ],
+      "version": "2.1_go_retro",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/GBA4iOS_v2.1.1.ipa",
+      "size": 11409137
+    },
+    {
+      "name": "GBTSInstallerX",
+      "bundleIdentifier": "com.gboxts.installer0",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "GBTSInstallerX — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 7595412,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/GBTSInstallerX_v1.0.1.ipa",
+          "localizedDescription": "GBTSInstallerX (GBTSInstallerX_v1.0.1.ipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "1.0.1",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/GBTSInstallerX_v1.0.1.ipa",
+      "size": 7595412
+    },
+    {
+      "name": "GBox TS",
+      "bundleIdentifier": "com.ncs.gboxts",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "GBox TS — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "5.6.6",
+          "buildVersion": "566",
+          "date": "2026-11-29",
+          "size": 11652778,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/GBoxPlusTS_v5.6.6.tipa",
+          "localizedDescription": "GBox TS (GBoxPlusTS_v5.6.6.tipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "5.6.6",
+          "buildVersion": "566",
+          "date": "2026-11-29",
+          "size": 7140957,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/GBoxTS_v5.6.6.ipa",
+          "localizedDescription": "GBox TS (GBoxTS_v5.6.6.ipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "5.6.6",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/GBoxPlusTS_v5.6.6.tipa",
+      "size": 11652778
+    },
+    {
+      "name": "GBox",
+      "bundleIdentifier": "com.ncs.gbox",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "GBox — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "6.0",
+          "buildVersion": "600",
+          "date": "2026-11-29",
+          "size": 7127774,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/GBox_v6.0.ipa",
+          "localizedDescription": "GBox (GBox_v6.0.ipa)",
+          "minOSVersion": "12.0"
+        },
+        {
+          "version": "5.7.3",
+          "buildVersion": "573",
+          "date": "2026-11-29",
+          "size": 11290594,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/GBoxPlus_v5.7.3.ipa",
+          "localizedDescription": "GBox (GBoxPlus_v5.7.3.ipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "5.7.3",
+          "buildVersion": "573",
+          "date": "2026-11-29",
+          "size": 6769362,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/GBox_v5.7.3.ipa",
+          "localizedDescription": "GBox (GBox_v5.7.3.ipa)",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "version": "6.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/GBox_v6.0.ipa",
+      "size": 7127774
+    },
+    {
+      "name": "TheBallz",
+      "bundleIdentifier": "com.GGBall.mumu",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "TheBallz — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "3.4",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 5941888,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/GGBall-Z3.4.ipa",
+          "localizedDescription": "TheBallz (GGBall-Z3.4.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.1",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 5884548,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TheBall3.1-Z.ipa",
+          "localizedDescription": "TheBallz (TheBall3.1-Z.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 5516599,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TheBall-3.0%28onejailbreak.com%29.ipa",
+          "localizedDescription": "TheBallz (TheBall-3.0(onejailbreak.com).ipa)",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "3.4",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/GGBall-Z3.4.ipa",
+      "size": 5941888
+    },
+    {
+      "name": "Hot Tub",
+      "bundleIdentifier": "com.c1d3r.Hot-Tub",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "Hot Tub — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "11",
+          "date": "2026-11-29",
+          "size": 21719175,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/HotTub-2.1.0.ipa",
+          "localizedDescription": "Hot Tub (HotTub-2.1.0.ipa)",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.1.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/HotTub-2.1.0.ipa",
+      "size": 21719175
+    },
+    {
+      "name": "LCSign",
+      "bundleIdentifier": "com.huami.LoadController",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "LCSign — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "2",
+          "date": "2026-11-29",
+          "size": 15447763,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/LCSign-1.1-2.ipa",
+          "localizedDescription": "LCSign (LCSign-1.1-2.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "6",
+          "date": "2026-11-29",
+          "size": 10990500,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/LCSign-1.0-6.ipa",
+          "localizedDescription": "LCSign (LCSign-1.0-6.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "7",
+          "date": "2026-11-29",
+          "size": 14269049,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/LCSign-1.0-7.ipa",
+          "localizedDescription": "LCSign (LCSign-1.0-7.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "8",
+          "date": "2026-11-29",
+          "size": 15269212,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/LCSign-1.0-8.ipa",
+          "localizedDescription": "LCSign (LCSign-1.0-8.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "9",
+          "date": "2026-11-29",
+          "size": 15399160,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/LCSign-1.0-9.ipa",
+          "localizedDescription": "LCSign (LCSign-1.0-9.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "4",
+          "date": "2026-11-29",
+          "size": 10075004,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/LCSign.ipa",
+          "localizedDescription": "LCSign (LCSign.ipa)",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.1",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/LCSign-1.1-2.ipa",
+      "size": 15447763
+    },
+    {
+      "name": "Limón",
+      "bundleIdentifier": "com.antique.Limon",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "Limón — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0.8.5",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 17327622,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Limon_v1.0.8.5.1%28onejailbreak.com%29.ipa",
+          "localizedDescription": "Limón (Limon_v1.0.8.5.1(onejailbreak.com).ipa)",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.0.8.5",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Limon_v1.0.8.5.1%28onejailbreak.com%29.ipa",
+      "size": 17327622
+    },
+    {
+      "name": "LingDongGG",
+      "bundleIdentifier": "com.mumu.LingDong",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "LingDongGG — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "3.1",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 3133877,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/LingDongGG3.1.ipa",
+          "localizedDescription": "LingDongGG (LingDongGG3.1.ipa)",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "3.1",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/LingDongGG3.1.ipa",
+      "size": 3133877
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "LiveContainer — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "3.4.62",
+          "buildVersion": "3.4.62",
+          "date": "2026-11-29",
+          "size": 2887028,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/LiveContainer-Beta.ipa",
+          "localizedDescription": "LiveContainer (LiveContainer-Beta.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.4.51",
+          "buildVersion": "3.4.51",
+          "date": "2026-11-29",
+          "size": 2808374,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/LiveContainer3.4.51.ipa",
+          "localizedDescription": "LiveContainer (LiveContainer3.4.51.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.3.51",
+          "buildVersion": "3.3.51",
+          "date": "2026-11-29",
+          "size": 3156277,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_3.3.51.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_3.3.51.ipa)"
+        },
+        {
+          "version": "3.2.64",
+          "buildVersion": "3.2.64",
+          "date": "2026-11-29",
+          "size": 3154729,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_3.2.64.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_3.2.64.ipa)"
+        },
+        {
+          "version": "3.1.59",
+          "buildVersion": "3.1.59",
+          "date": "2026-11-29",
+          "size": 2962241,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_3.1.59%28beta%29.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_3.1.59(beta).ipa)"
+        },
+        {
+          "version": "3.1.58",
+          "buildVersion": "3.1.58",
+          "date": "2026-11-29",
+          "size": 2962176,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_3.1.58%28beta%29.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_3.1.58(beta).ipa)"
+        },
+        {
+          "version": "3.0.0",
+          "buildVersion": "3.0.0",
+          "date": "2026-11-29",
+          "size": 947291,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_2.1.2.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_2.1.2.ipa)"
+        },
+        {
+          "version": "3.0.0",
+          "buildVersion": "3.0.0",
+          "date": "2026-11-29",
+          "size": 937514,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_3.0.0.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_3.0.0.ipa)"
+        },
+        {
+          "version": "2.1.2",
+          "buildVersion": "2.1.2",
+          "date": "2026-11-29",
+          "size": 207881,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_2.1.2-1.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_2.1.2-1.ipa)"
+        },
+        {
+          "version": "2.1",
+          "buildVersion": "2.1",
+          "date": "2026-11-29",
+          "size": 143602,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_2.0-8.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_2.0-8.ipa)"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 103366,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_2.0-1.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_2.0-1.ipa)"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 103134,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_2.0-2.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_2.0-2.ipa)"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 129205,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_2.0-3.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_2.0-3.ipa)"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 102662,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_2.0-5.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_2.0-5.ipa)"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 129674,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_2.0-6.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_2.0-6.ipa)"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "2.0",
+          "date": "2026-11-29",
+          "size": 133667,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_2.0-7.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_2.0-7.ipa)"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 103178,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_2.0-iOS17.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_2.0-iOS17.ipa)"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 103901,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_2.0-pr-2.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_2.0-pr-2.ipa)"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "2.0",
+          "date": "2026-11-29",
+          "size": 128865,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_2.0.2.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_2.0.2.ipa)"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 129245,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_2.0.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_2.0.ipa)"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 111712,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_1.0-1%2Bdebug%203.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_1.0-1+debug 3.ipa)"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 111677,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_1.0-1%2Bdebug.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_1.0-1+debug.ipa)"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 86738,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.livecontainer_1.0.ipa",
+          "localizedDescription": "LiveContainer (com.kdt.livecontainer_1.0.ipa)"
+        }
+      ],
+      "version": "3.4.62",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/LiveContainer-Beta.ipa",
+      "size": 2887028
+    },
+    {
+      "name": "MuffinStoreJailed",
+      "bundleIdentifier": "dev.mineek.MuffinStoreJailed",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "MuffinStoreJailed — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 459185,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/MuffinStoreJailed.ipa",
+          "localizedDescription": "MuffinStoreJailed (MuffinStoreJailed.ipa)",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/MuffinStoreJailed.ipa",
+      "size": 459185
+    },
+    {
+      "name": "Osushi",
+      "bundleIdentifier": "com.straight-tamago.Osushi",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "Osushi — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 549939,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Osushi%203.tipa",
+          "localizedDescription": "Osushi (Osushi 3.tipa)"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 549939,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Osushi.tipa",
+          "localizedDescription": "Osushi (Osushi.tipa)"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Osushi%203.tipa",
+      "size": 549939
+    },
+    {
+      "name": "Phœnix",
+      "bundleIdentifier": "supplies.wall.phoenix",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "Phœnix — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "6.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 23368425,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Phoenix6.ipa",
+          "localizedDescription": "Phœnix (Phoenix6.ipa)",
+          "minOSVersion": "6.0"
+        }
+      ],
+      "version": "6.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Phoenix6.ipa",
+      "size": 23368425
+    },
+    {
+      "name": "QPEhelper",
+      "bundleIdentifier": "com.qpe.helper",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "QPEhelper — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "3.8最终版",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 2410391,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/QPEhelperv3.8.tipa",
+          "localizedDescription": "QPEhelper (QPEhelperv3.8.tipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "3.8最终版",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 2078875,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/QPEhelperv3.8%E6%9C%80%E7%BB%88%E7%89%88%E6%9C%AC.tipa",
+          "localizedDescription": "QPEhelper (QPEhelperv3.8最终版本.tipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "3.8最终版",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 2410391,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/QPEhelperv3.8%E6%B7%BB%E5%8A%A0%E4%B8%8B%E8%BD%BD%E5%9C%B0%E5%9D%80.tipa",
+          "localizedDescription": "QPEhelper (QPEhelperv3.8添加下载地址.tipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "3.8最终版",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/QPEhelperv3.8.tipa",
+      "size": 2410391
+    },
+    {
+      "name": "SaiGon",
+      "bundleIdentifier": "com.hoahuynh.SaiGonjb",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "SaiGon — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0~alpha2_fix",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1128045,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SaiGon_1.0~alpha2_fix.ipa",
+          "localizedDescription": "SaiGon (SaiGon_1.0~alpha2_fix.ipa)",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.0~alpha2_fix",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SaiGon_1.0~alpha2_fix.ipa",
+      "size": 1128045
+    },
+    {
+      "name": "Serotonin",
+      "bundleIdentifier": "pisshill.usprebooter",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "Serotonin — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 8065668,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Serotonin1.2.1-1.tipa",
+          "localizedDescription": "Serotonin (Serotonin1.2.1-1.tipa)",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/Serotonin1.2.1-1.tipa",
+      "size": 8065668
+    },
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "SideStore — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "0.5.9-nightly.2024.11.10.1+489843f",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 9254283,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SideStore-0.5.9-nightly.ipa",
+          "localizedDescription": "SideStore (SideStore-0.5.9-nightly.ipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "0.5.9-nightly.2024.11.10.1+489843f",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SideStore-0.5.9-nightly.ipa",
+      "size": 9254283
+    },
+    {
+      "name": "SpeedGG-Z",
+      "bundleIdentifier": "com.SpeedGG.mumu",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "SpeedGG-Z — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "3.9.2",
+          "buildVersion": "4",
+          "date": "2026-11-29",
+          "size": 3513664,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SpeedGG-Z%203.9.2.ipa",
+          "localizedDescription": "SpeedGG-Z (SpeedGG-Z 3.9.2.ipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "3.8",
+          "buildVersion": "4",
+          "date": "2026-11-29",
+          "size": 1683990,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SpeedGG-Z3.8.ipa",
+          "localizedDescription": "SpeedGG-Z (SpeedGG-Z3.8.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.6",
+          "buildVersion": "4",
+          "date": "2026-11-29",
+          "size": 1533871,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SpeedGG-Z3.6.ipa",
+          "localizedDescription": "SpeedGG-Z (SpeedGG-Z3.6.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.5",
+          "buildVersion": "4",
+          "date": "2026-11-29",
+          "size": 1522466,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SpeedGG-Z3.5.ipa",
+          "localizedDescription": "SpeedGG-Z (SpeedGG-Z3.5.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.1.1",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1604651,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SpeedGG3.1.1Z.ipa",
+          "localizedDescription": "SpeedGG-Z (SpeedGG3.1.1Z.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1597575,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SpeedGG-z.ipa",
+          "localizedDescription": "SpeedGG-Z (SpeedGG-z.ipa)",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "3.9.2",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SpeedGG-Z%203.9.2.ipa",
+      "size": 3513664
+    },
+    {
+      "name": "SpeedGG",
+      "bundleIdentifier": "com.mumu.Speed",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "SpeedGG — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "3.3",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1172261,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SpeedGG_3.3_Eng.ipa",
+          "localizedDescription": "SpeedGG (SpeedGG_3.3_Eng.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 691498,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SpeedGG3.0.ipa",
+          "localizedDescription": "SpeedGG (SpeedGG3.0.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1121157,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SpeedGG_3.0_Eng.ipa",
+          "localizedDescription": "SpeedGG (SpeedGG_3.0_Eng.ipa)",
+          "minOSVersion": 10.0
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 632595,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SpeedGG.ipa",
+          "localizedDescription": "SpeedGG (SpeedGG.ipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1000307,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SpeedGG_2.0_Eng.ipa",
+          "localizedDescription": "SpeedGG (SpeedGG_2.0_Eng.ipa)",
+          "minOSVersion": 10.0
+        }
+      ],
+      "version": "3.3",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/SpeedGG_3.3_Eng.ipa",
+      "size": 1172261
+    },
+    {
+      "name": "StatusMagic",
+      "bundleIdentifier": "com.avangelista.StatusMagic",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "StatusMagic — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 818418,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/StatusMagic-TrollStore2.tipa",
+          "localizedDescription": "StatusMagic (StatusMagic-TrollStore2.tipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "1.0.2",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/StatusMagic-TrollStore2.tipa",
+      "size": 818418
+    },
+    {
+      "name": "TDS CarPlay",
+      "bundleIdentifier": "net.thomasdye.TDS-Video",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "TDS CarPlay — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "8",
+          "date": "2026-11-29",
+          "size": 2943369,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDS%20Video-1.2.8%28onejailbreak.com%29.ipa",
+          "localizedDescription": "TDS Video (TDS Video-1.2.8(onejailbreak.com).ipa)",
+          "minOSVersion": 10.0
+        },
+        {
+          "version": "1.2",
+          "buildVersion": "4",
+          "date": "2026-11-29",
+          "size": 2967928,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDS.Video-1.2.4%28onejailbreak.com%29.ipa",
+          "localizedDescription": "TDS Video (TDS.Video-1.2.4(onejailbreak.com).ipa)",
+          "minOSVersion": "16.5"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "13",
+          "date": "2026-11-29",
+          "size": 2346702,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDS%20CarPlay-1.0b13.ipa",
+          "localizedDescription": "TDS CarPlay (TDS CarPlay-1.0b13.ipa)",
+          "minOSVersion": 10.0
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "14",
+          "date": "2026-11-29",
+          "size": 2331386,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDS%20CarPlay-1.0b14.ipa",
+          "localizedDescription": "TDS CarPlay (TDS CarPlay-1.0b14.ipa)",
+          "minOSVersion": 10.0
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "19",
+          "date": "2026-11-29",
+          "size": 3012822,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDS-CarPlay-1.0b19%28onejailbreak.com%29.ipa",
+          "localizedDescription": "TDS CarPlay (TDS-CarPlay-1.0b19(onejailbreak.com).ipa)",
+          "minOSVersion": 10.0
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "4",
+          "date": "2026-11-29",
+          "size": 4447834,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDS.Video%28onejailbreak.com%29.ipa",
+          "localizedDescription": "TDS CarPlay (TDS.Video(onejailbreak.com).ipa)",
+          "minOSVersion": "16.5"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "13",
+          "date": "2026-11-29",
+          "size": 2346702,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDSCarPlay-1.0b13.ipa",
+          "localizedDescription": "TDS CarPlay (TDSCarPlay-1.0b13.ipa)",
+          "minOSVersion": 10.0
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "15",
+          "date": "2026-11-29",
+          "size": 2332282,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDSCarPlay-1.0b15.ipa",
+          "localizedDescription": "TDS CarPlay (TDSCarPlay-1.0b15.ipa)",
+          "minOSVersion": 10.0
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "16",
+          "date": "2026-11-29",
+          "size": 2336667,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDSCarPlay-1.0b16%28onejailbreak.com%29.ipa",
+          "localizedDescription": "TDS CarPlay (TDSCarPlay-1.0b16(onejailbreak.com).ipa)",
+          "minOSVersion": 10.0
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "17",
+          "date": "2026-11-29",
+          "size": 2348393,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDSCarPlay-1.0b17%28onejailbreak.com%29.ipa",
+          "localizedDescription": "TDS CarPlay (TDSCarPlay-1.0b17(onejailbreak.com).ipa)",
+          "minOSVersion": 10.0
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "18",
+          "date": "2026-11-29",
+          "size": 2364321,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDSCarPlay-1.0b18%28onejailbreak.com%29.ipa",
+          "localizedDescription": "TDS CarPlay (TDSCarPlay-1.0b18(onejailbreak.com).ipa)",
+          "minOSVersion": 10.0
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "4",
+          "date": "2026-11-29",
+          "size": 2860398,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDSVideo-1.0.ipa",
+          "localizedDescription": "TDS Video (TDSVideo-1.0.ipa)",
+          "minOSVersion": 10.0
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "10",
+          "date": "2026-11-29",
+          "size": 3472421,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDSVideo-1.0b10.ipa",
+          "localizedDescription": "TDS Video (TDSVideo-1.0b10.ipa)",
+          "minOSVersion": 10.0
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "12",
+          "date": "2026-11-29",
+          "size": 3493555,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDSVideo-1.0b12.ipa",
+          "localizedDescription": "TDS CarPlay (TDSVideo-1.0b12.ipa)",
+          "minOSVersion": 10.0
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "6",
+          "date": "2026-11-29",
+          "size": 2799452,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDSVideo-1.0b6.ipa",
+          "localizedDescription": "TDS Video (TDSVideo-1.0b6.ipa)",
+          "minOSVersion": 10.0
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "7",
+          "date": "2026-11-29",
+          "size": 2802751,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDSVideo-1.0b7.ipa",
+          "localizedDescription": "TDS Video (TDSVideo-1.0b7.ipa)",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.2",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TDS%20Video-1.2.8%28onejailbreak.com%29.ipa",
+      "size": 2943369
+    },
+    {
+      "name": "TheBall",
+      "bundleIdentifier": "com.mumu.iosshare",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "TheBall — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "2.9",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1463866,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TheBall2.9%28onejailbreak.com%29.ipa",
+          "localizedDescription": "TheBall (TheBall2.9(onejailbreak.com).ipa)",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "2.7",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1459431,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TheBall2.7%28onejailbreak.com%29.ipa",
+          "localizedDescription": "TheBall (TheBall2.7(onejailbreak.com).ipa)",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "2.6",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1430965,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TheBall2.6%28onejailbreak.com%29.ipa",
+          "localizedDescription": "TheBall (TheBall2.6(onejailbreak.com).ipa)",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "2.5",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1430586,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TheBall2.5%28onejailbreak.com%29.ipa",
+          "localizedDescription": "TheBall (TheBall2.5(onejailbreak.com).ipa)",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "2.5",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1430586,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TheBall2.5%28onejailbreak.com%29.ipa.ipa",
+          "localizedDescription": "TheBall (TheBall2.5(onejailbreak.com).ipa.ipa)",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "2.3",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1423968,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TheBall2.3%28onejailbreak.com%29.ipa",
+          "localizedDescription": "TheBall (TheBall2.3(onejailbreak.com).ipa)",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "2.2",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1413716,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TheBall2.2%28onejailbreak.com%29.ipa",
+          "localizedDescription": "TheBall (TheBall2.2(onejailbreak.com).ipa)",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.8",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1368847,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TheBall_1.8.tipa",
+          "localizedDescription": "TheBall (TheBall_1.8.tipa)",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.3",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 926016,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TheBall%E5%B7%A8%E9%AD%94%E6%82%AC%E6%B5%AE%E7%AA%97_1.3.tipa",
+          "localizedDescription": "TheBall (TheBall巨魔悬浮窗_1.3.tipa)",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "version": "2.9",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TheBall2.9%28onejailbreak.com%29.ipa",
+      "size": 1463866
+    },
+    {
+      "name": "TrollAppDuplicator-1.2.tipa",
+      "bundleIdentifier": "com.zznq.trollappduplicator",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "TrollAppDuplicator-1.2.tipa — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "1.2",
+          "date": "2026-11-29",
+          "size": 176947,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollAppDuplicator-1.2.tipa",
+          "localizedDescription": "TrollAppDuplicator-1.2.tipa (TrollAppDuplicator-1.2.tipa)"
+        },
+        {
+          "version": "1.2",
+          "buildVersion": "1.2",
+          "date": "2026-11-29",
+          "size": 176947,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollAppDuplicator1-2.tipa",
+          "localizedDescription": "TrollAppDuplicator1-2.tipa (TrollAppDuplicator1-2.tipa)"
+        },
+        {
+          "version": "1.1",
+          "buildVersion": "1.1",
+          "date": "2026-11-29",
+          "size": 175605,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollAppDuplicator.ipa",
+          "localizedDescription": "TrollAppDuplicator.ipa (TrollAppDuplicator.ipa)"
+        }
+      ],
+      "version": "1.2",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollAppDuplicator-1.2.tipa",
+      "size": 176947
+    },
+    {
+      "name": "TrollCM",
+      "bundleIdentifier": "com.iosdump.trollcm",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "TrollCM — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.1.2",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 3446372,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollCM_1.1.2.tipa",
+          "localizedDescription": "TrollCM (TrollCM_1.1.2.tipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.1.1",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 3444663,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollCM_1.1.1.tipa",
+          "localizedDescription": "TrollCM (TrollCM_1.1.1.tipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "1.1.2",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollCM_1.1.2.tipa",
+      "size": 3446372
+    },
+    {
+      "name": "巨魔清理工具",
+      "bundleIdentifier": "mumu.trollclean",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "巨魔清理工具 — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1908094,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollCleanTool.ipa",
+          "localizedDescription": "巨魔清理工具 (TrollCleanTool.ipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollCleanTool.ipa",
+      "size": 1908094
+    },
+    {
+      "name": "TrollFools",
+      "bundleIdentifier": "com.huami.TrollFools",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "TrollFools — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "2.10",
+          "buildVersion": "3",
+          "date": "2026-11-29",
+          "size": 14169996,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollFools14_2.10-3%40huamidev.tipa",
+          "localizedDescription": "TrollFools (TrollFools14_2.10-3@huamidev.tipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.10",
+          "buildVersion": "3",
+          "date": "2026-11-29",
+          "size": 6376982,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollFools_2.10-3%40huamidev.tipa",
+          "localizedDescription": "TrollFools (TrollFools_2.10-3@huamidev.tipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "2.10",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollFools14_2.10-3%40huamidev.tipa",
+      "size": 14169996
+    },
+    {
+      "name": "TrollFools",
+      "bundleIdentifier": "wiki.qaq.TrollFools",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "TrollFools — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "2.6",
+          "buildVersion": "6",
+          "date": "2026-11-29",
+          "size": 5552703,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollFools14_2.6-6.tipa",
+          "localizedDescription": "TrollFools (TrollFools14_2.6-6.tipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "2.6",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollFools14_2.6-6.tipa",
+      "size": 5552703
+    },
+    {
+      "name": "TrollOpen",
+      "bundleIdentifier": "com.charlieleung.TrollOpen",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "TrollOpen — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 630864,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollOpen.ipa",
+          "localizedDescription": "TrollOpen (TrollOpen.ipa)",
+          "minOSVersion": "15.6"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollOpen.ipa",
+      "size": 630864
+    },
+    {
+      "name": "虚拟定位",
+      "bundleIdentifier": "com.mika.LocationSimulation",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "虚拟定位 — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1263434,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollStore-141.ipa",
+          "localizedDescription": "虚拟定位 (TrollStore-141.ipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "1.4.1",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollStore-141.ipa",
+      "size": 1263434
+    },
+    {
+      "name": "TrollWatcher",
+      "bundleIdentifier": "me.baba.trollwatcher.lite",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "TrollWatcher — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "2",
+          "date": "2026-11-29",
+          "size": 1034257,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollWatcher_Lite_1.0.0.tipa",
+          "localizedDescription": "TrollWatcher (TrollWatcher_Lite_1.0.0.tipa)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "2",
+          "date": "2026-11-29",
+          "size": 1034257,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/me.baba.trollwatcher.lite_1.0.0.ipa",
+          "localizedDescription": "TrollWatcher (me.baba.trollwatcher.lite_1.0.0.ipa)",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/TrollWatcher_Lite_1.0.0.tipa",
+      "size": 1034257
+    },
+    {
+      "name": "VansonMod",
+      "bundleIdentifier": "com.vanson.modifier",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "VansonMod — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "2.3",
+          "buildVersion": "2.3",
+          "date": "2026-11-29",
+          "size": 1295703,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/VansonMod_v2.3.tipa",
+          "localizedDescription": "VansonMod (VansonMod_v2.3.tipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "2.3",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/VansonMod_v2.3.tipa",
+      "size": 1295703
+    },
+    {
+      "name": "ZiniTevi",
+      "bundleIdentifier": "jb.zini.tevi.5B36WA5Y2F",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "ZiniTevi — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.4.9",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 20737283,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/ZiniTevi_1.4.9.ipa",
+          "localizedDescription": "ZiniTevi (ZiniTevi_1.4.9.ipa)",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "version": "1.4.9",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/ZiniTevi_1.4.9.ipa",
+      "size": 20737283
+    },
+    {
+      "name": "FrontBoardAppLauncher",
+      "bundleIdentifier": "com.kdt.frontboardapplauncher",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "FrontBoardAppLauncher — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.3",
+          "buildVersion": "2",
+          "date": "2026-11-29",
+          "size": 27541,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.frontboardapplauncher_0.0.1.tipa",
+          "localizedDescription": "FrontBoardAppLauncher (com.kdt.frontboardapplauncher_0.0.1.tipa)",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "version": "1.3",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.frontboardapplauncher_0.0.1.tipa",
+      "size": 27541
+    },
+    {
+      "name": "SparseBox",
+      "bundleIdentifier": "com.kdt.sparsebox",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "SparseBox — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 7278525,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.sparsebox_0.0.1.ipa",
+          "localizedDescription": "SparseBox (com.kdt.sparsebox_0.0.1.ipa)"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.kdt.sparsebox_0.0.1.ipa",
+      "size": 7278525
+    },
+    {
+      "name": "UiharuX Free",
+      "bundleIdentifier": "com.straight-tamago.uiharux",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "UiharuX Free — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "2.1",
+          "buildVersion": "2",
+          "date": "2026-11-29",
+          "size": 2038014,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.straight-tamago.uiharux-2.1-free.ipa",
+          "localizedDescription": "UiharuX Free (com.straight-tamago.uiharux-2.1-free.ipa)",
+          "minOSVersion": "12.0"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "2",
+          "date": "2026-11-29",
+          "size": 2038072,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.straight-tamago.uiharux-2.0-free.ipa",
+          "localizedDescription": "UiharuX Free (com.straight-tamago.uiharux-2.0-free.ipa)",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "version": "2.1",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/com.straight-tamago.uiharux-2.1-free.ipa",
+      "size": 2038014
+    },
+    {
+      "name": "ESign",
+      "bundleIdentifier": "p3.xyz.yyyue.esign",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "ESign — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "4.8.2",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 7120626,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/esign_4.8.2.ipa",
+          "localizedDescription": "ESign (esign_4.8.2.ipa)",
+          "minOSVersion": "11.0"
+        }
+      ],
+      "version": "4.8.2",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/esign_4.8.2.ipa",
+      "size": 7120626
+    },
+    {
+      "name": "h3lix",
+      "bundleIdentifier": "org.tihmstar.h3lix",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "h3lix — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 8792350,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/h3lix.ipa",
+          "localizedDescription": "h3lix (h3lix.ipa)",
+          "minOSVersion": "10.0"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/h3lix.ipa",
+      "size": 8792350
+    },
+    {
+      "name": "iOSspeed",
+      "bundleIdentifier": "com.ui.speed",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "iOSspeed — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.03",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1688478,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/iOSspeedV1.03.tipa",
+          "localizedDescription": "iOSspeed (iOSspeedV1.03.tipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.02",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1690125,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/iOSspeed1.02.tipa",
+          "localizedDescription": "iOSspeed (iOSspeed1.02.tipa)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.01",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 1237143,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/iOSspeed_1.0.1.tipa",
+          "localizedDescription": "IOSspeed (iOSspeed_1.0.1.tipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "1.03",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/iOSspeedV1.03.tipa",
+      "size": 1688478
+    },
+    {
+      "name": "meow",
+      "bundleIdentifier": "jp.meowbrek2.beta.troll",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "meow — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.1.5-beta",
+          "buildVersion": "1D159",
+          "date": "2026-11-29",
+          "size": 23691878,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/meowbrek2_1.1.5_TS.tipa",
+          "localizedDescription": "meow (meowbrek2_1.1.5_TS.tipa)",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.1.5-beta",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/meowbrek2_1.1.5_TS.tipa",
+      "size": 23691878
+    },
+    {
+      "name": "misaka",
+      "bundleIdentifier": "com.straight-tamago.misakaRS",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "misaka — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "2.5.1 Beta",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 16143690,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/misaka.ipa",
+          "localizedDescription": "misaka (misaka.ipa)",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "2.5.1 Beta",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/misaka.ipa",
+      "size": 16143690
+    },
+    {
+      "name": "wifiscanner_TS.ipa",
+      "bundleIdentifier": "com.nrkvv.wifiscanner",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "wifiscanner_TS.ipa — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1.0",
+          "date": "2026-11-29",
+          "size": 357035,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/wifiscanner_TS.ipa",
+          "localizedDescription": "wifiscanner_TS.ipa (wifiscanner_TS.ipa)",
+          "minOSVersion": "7.0"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/wifiscanner_TS.ipa",
+      "size": 357035
+    },
+    {
+      "name": "yalu102",
+      "bundleIdentifier": "kim.cracksby.yalu102",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "yalu102 — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 7959638,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/yalu102.ipa",
+          "localizedDescription": "yalu102 (yalu102.ipa)",
+          "minOSVersion": "10.0"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/yalu102.ipa",
+      "size": 7959638
+    },
+    {
+      "name": "ytpatch",
+      "bundleIdentifier": "com.nathan.ytpatch",
+      "developerName": "qbap / ONEJailbreak",
+      "localizedDescription": "ytpatch — from qbap/ONEJailbreak repository.",
+      "tintColor": "#3478F6",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 2831467,
+          "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/ytpatch.tipa",
+          "localizedDescription": "ytpatch (ytpatch.tipa)",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/qbap/ONEJailbreak/main/ytpatch.tipa",
+      "size": 2831467
+    }
+  ],
+  "news": []
+}
